@@ -1,27 +1,12 @@
 {
-  "name": "minimal-mistakes",
+  "name": "s-yeoyul.github.io",
   "private": true,
-  "version": "4.27.1",
-  "description": "Minimal Mistakes 2 column Jekyll theme.",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/mmistakes/minimal-mistakes.git"
+  "type": "module",
+  "description": "Hand-made static site generator for s-yeoyul.github.io (no dependencies).",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node src/serve.mjs",
+    "drafts": "node src/serve.mjs --drafts"
   },
-  "keywords": [
-    "jekyll",
-    "theme",
-    "minimal"
-  ],
-  "author": "Michael Rose",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/mmistakes/minimal-mistakes/issues"
-  },
-  "homepage": "https://mmistakes.github.io/minimal-mistakes/",
-  "engines": {
-    "node": ">= 0.10.0"
-  },
-  "devDependencies": {
-    "uglify-js": "^3.17.4"
-  }
+  "engines": { "node": ">=20" }
 }

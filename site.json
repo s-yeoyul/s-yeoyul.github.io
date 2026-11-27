@@ -1,0 +1,44 @@
+{
+  "title": "Sangmyeon Yoon",
+  "url": "https://s-yeoyul.github.io",
+  "description": "A journey to find happiness",
+  "lang": "en",
+
+  "author": {
+    "name": "Sangmyeon Yoon",
+    "photo": "/images/bio-photo.jpg",
+    "role": "Undergraduate student, Electrical and Computer Engineering, Seoul National University",
+    "location": "Seoul, Korea",
+    "bio": [
+      "Hello, I'm Sangmyeon Yoon, a student in the Department of Electrical and Computer Engineering at Seoul National University.",
+      "These days I am interested in **computer architecture** and **system security**."
+    ],
+    "links": [
+      { "label": "Email", "url": "mailto:springyy1011@snu.ac.kr" },
+      { "label": "GitHub", "url": "https://github.com/s-yeoyul" }
+    ]
+  },
+
+  "nav": [
+    { "label": "home", "url": "/" },
+    { "label": "writing", "url": "/writing/" }
+  ],
+
+  "home": {
+    "recentPosts": 5,
+    "sections": [
+      {
+        "title": "Experience",
+        "items": [
+          { "text": "Intern, MangoBoost", "date": "2025" }
+        ]
+      },
+      {
+        "title": "Education",
+        "items": [
+          { "text": "B.S., Electrical and Computer Engineering, Seoul National University", "date": "" }
+        ]
+      }
+    ]
+  }
+}
